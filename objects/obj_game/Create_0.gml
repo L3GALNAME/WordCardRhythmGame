@@ -1,4 +1,4 @@
-/// @description Insert description here
+/// @description Set up game
 window_enable_borderless_fullscreen(true);
 
 #region Scaling
@@ -54,4 +54,8 @@ function roomMouse_get_pos(rx, ry) {
 
 #region Game Variables
 	global.ScaleStyle = false;
+	global.rounds = 0;
+	global.sets = 0;
 #endregion
+
+room = rm_play;
